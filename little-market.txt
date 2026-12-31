@@ -1,0 +1,16 @@
+little-market/
+│
+├── index.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── images/
+    ├── logo.png
+    ├── product1.jpg
+    ├── product2.jpg
+    ├── product3.jpg
+    └── banner.jpg
